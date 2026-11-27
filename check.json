@@ -1,0 +1,44 @@
+{
+  "command": [
+    "node",
+    "app.mjs"
+  ],
+  "expected": {
+    "scanned_pages": 4,
+    "flagged_words": 3,
+    "empty_pages": [
+      "p04"
+    ],
+    "review_queue": [
+      {
+        "page": "p01",
+        "word_count": 3,
+        "deficit": 0.1333,
+        "flags": [
+          {
+            "position": 2,
+            "text": "East",
+            "confidence": 0.4
+          }
+        ]
+      },
+      {
+        "page": "p02",
+        "word_count": 2,
+        "deficit": 0.11,
+        "flags": [
+          {
+            "position": 1,
+            "text": "Harbor",
+            "confidence": 0.68
+          },
+          {
+            "position": 2,
+            "text": "Wind",
+            "confidence": 0.7
+          }
+        ]
+      }
+    ]
+  }
+}

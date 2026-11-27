@@ -1,0 +1,48 @@
+{
+  "confidence_threshold": 0.8,
+  "pages": [
+    {
+      "page": "p02",
+      "words": [
+        {
+          "text": "Harbor",
+          "confidence": 0.68
+        },
+        {
+          "text": "Wind",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "page": "p01",
+      "words": [
+        {
+          "text": "Pier",
+          "confidence": 0.93
+        },
+        {
+          "text": "East",
+          "confidence": 0.4
+        },
+        {
+          "text": "Heights",
+          "confidence": 0.8
+        }
+      ]
+    },
+    {
+      "page": "p03",
+      "words": [
+        {
+          "text": "Cove",
+          "confidence": 0.9
+        }
+      ]
+    },
+    {
+      "page": "p04",
+      "words": []
+    }
+  ]
+}
